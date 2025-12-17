@@ -1,0 +1,82 @@
+/* DateRangePicker.css */
+.custom-date-picker-wrapper {
+  position: relative;
+}
+
+.date-display-button {
+  font-size: 14px !important;
+  color: #4a5068 !important;
+}
+
+.date-display-button:hover {
+  border-color: #1890ff !important;
+}
+
+/* Style the popup calendar */
+.custom-date-range-popup {
+  padding: 12px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 6px 16px 0 rgba(0, 0, 0, 0.08) !important;
+}
+
+.custom-date-range-popup .ant-picker-panel {
+  border: none !important;
+}
+
+.custom-date-range-popup .ant-picker-header {
+  border-bottom: 1px solid #f0f0f0 !important;
+  padding: 8px 0 !important;
+}
+
+.custom-date-range-popup .ant-picker-header button {
+  color: #4a5068 !important;
+}
+
+.custom-date-range-popup .ant-picker-cell {
+  padding: 4px 0 !important;
+}
+
+.custom-date-range-popup .ant-picker-cell-in-view {
+  color: #4a5068 !important;
+}
+
+.custom-date-range-popup .ant-picker-cell-selected .ant-picker-cell-inner {
+  background: #1890ff !important;
+  border-radius: 2px !important;
+  color: white !important;
+}
+
+.custom-date-range-popup .ant-picker-cell-in-range::before {
+  background: #e6f7ff !important;
+}
+
+.custom-date-range-popup .ant-picker-time-panel {
+  display: none !important;
+}
+
+/* Header styling */
+.custom-date-range-popup .ant-picker-header-view {
+  font-weight: 600 !important;
+  color: #4a5068 !important;
+}
+
+/* Today button */
+.custom-date-range-popup .ant-picker-today-btn {
+  color: #1890ff !important;
+}
+
+/* Range start and end styling */
+.custom-date-range-popup .ant-picker-cell-range-start .ant-picker-cell-inner,
+.custom-date-range-popup .ant-picker-cell-range-end .ant-picker-cell-inner {
+  background: #1890ff !important;
+  border-radius: 2px !important;
+}
+
+/* Hover effect */
+.custom-date-range-popup
+  .ant-picker-cell:hover:not(.ant-picker-cell-selected):not(
+    .ant-picker-cell-range-start
+  ):not(.ant-picker-cell-range-end)
+  .ant-picker-cell-inner {
+  background: #f5f5f5 !important;
+}

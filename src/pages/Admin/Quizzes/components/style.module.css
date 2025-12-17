@@ -1,0 +1,24 @@
+.questionInput {
+  border: 1px solid #a9a9a933 !important;
+  background-color: #fff !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  background: transparent !important;
+}
+
+.selected {
+  border: 1px solid #34BFA2 !important;
+  color: #34BFA2 !important;
+}
+
+.transparentInput {
+  border: 1px solid #a9a9a933 !important;
+  background-color: #fff !important;
+}
+
+.label {
+  color: #383838CC;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+}

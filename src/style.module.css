@@ -1,0 +1,169 @@
+.button {
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: light-dark(var(--bgWhite), #000);
+
+    &[data-variant="outline"] {
+        color: light-dark(#427A8A, #427A8A);
+    }
+
+    &[data-variant="subtle"] {
+        color: light-dark(#427A8A, #427A8A);
+    }
+
+    &[data-variant="transparent"] {
+        color: light-dark(#427A8A, #427A8A);
+    }
+
+    &[data-variant="default"] {
+        color: light-dark(#427A8A, #427A8A);
+    }
+
+    &[data-variant="error"] {
+        background-color: var(--error);
+        color: light-dark(var(--bgWhite), var(--bgWhite));
+    }
+
+    &[data-variant="alert-red"] {
+        background-color: #FF342D;
+        color: light-dark(var(--bgWhite), var(--bgWhite));
+    }
+
+    &[data-variant="warning"] {
+        background-color: var(--warning);
+        color: light-dark(var(--bgWhite), var(--bgWhite));
+    }
+
+    &[data-variant="pop-yellow"] {
+        background-color: #ffdf70;
+        color: light-dark(#000, #000);
+    }
+
+    &[data-variant="white"] {
+        background-color: var(--bgWhite);
+        color: light-dark(#427A8A, #427A8A);
+    }
+
+    &[data-variant="deepWhite"] {
+        background-color: var(--mantine-color-white);
+        color: light-dark(#427A8A, #427A8A);
+    }
+
+    &:hover {
+        opacity: 0.9;
+    }
+
+    &[data-disabled="true"] {
+        background: light-dark(var(--mantine-color-gray-1), var(--deep-tropical)) !important;
+        color: light-dark(var(--mantine-color-gray-5), var(--mantine-color-gray-5)) !important;
+        border: 1px solid light-dark(var(--mantine-color-gray-5), var(--mantine-color-gray-5)) !important;
+    }
+}
+
+.accordionRoot {
+  border-radius: 12px;
+}
+
+.accordionItem {
+  background-color: #2d2d2d;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.accordionItem[data-active="true"] {
+  background-color: transparent;
+  border-color: #427A8A;
+}
+
+.accordionControl {
+  background-color: #2d2d2d;
+  color: #ffffff;
+  border-bottom: 1px solid #3a3a3a;
+  border-radius: 12px;
+  padding: 14px 18px;
+  transition: all 0.2s ease;
+}
+
+.accordionControl:hover {
+  background-color: #3a3a3a;
+}
+
+.accordionControl[data-active="true"] {
+  background-color: #427A8A;
+  color: #ffffff;
+}
+
+.accordionPanel {
+  color: #e0e0e0;
+}
+
+.tabsList {
+    position: relative;
+    margin-bottom: var(--mantine-spacing-md);
+}
+
+.tabsTab {
+    color: var(--textBlack);
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 500;
+    opacity: 0.6;
+
+    &[data-active] {
+        color: #427A8A;
+        font-weight: 600;
+        opacity: 1;
+    }
+}
+
+.tabPanel {
+    padding: 10px 15px;
+}
+
+.selectOptionHover:hover {
+  background: #333333 !important;
+  color: #ffffff !important;
+  border-radius: 6px !important;
+}
+
+.selectOptionHover[data-checked="true"] {
+  background: #333333 !important;
+  color: #fff !important;
+  border-radius: 6px !important;
+}
+
+/* 🩶 Fix RichTextEditor controls for dark theme */
+.mantine-RichTextEditor-control {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border-color: #3a3a3a !important;
+}
+
+.mantine-RichTextEditor-control:hover {
+  background-color: #3a3a3a !important;
+  color: #ffffff !important;
+}
+
+.mantine-RichTextEditor-control[data-active="true"] {
+  background-color: #427A8A !important;
+  color: #ffffff !important;
+}
+
+/* Controls group container */
+.mantine-RichTextEditor-controlsGroup {
+  background-color: transparent !important;
+  border-color: #3a3a3a !important;
+}
+
+.hide-scrollbar {
+  /* Hide scrollbar for Chrome, Safari, and Edge */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer and Edge */
+}
+
+/* Hide scrollbar for Webkit-based browsers (Chrome, Safari, Edge) */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
